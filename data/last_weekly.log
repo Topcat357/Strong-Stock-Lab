@@ -1,2 +1,5 @@
-[19:21:22] Wrote data/report_latest.md
+
+1 Failed download:
+['AAOI']: OperationalError('database is locked')
+[22:02:37] Wrote data/report_latest.md
 cohort_2026-11-29.csv already exists; past cohorts are never rebuilt (use --force today only).
