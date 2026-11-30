@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-29T19:16-05:00",
+  "as_of": "2026-11-29T19:20-05:00",
   "news_source_agreement": {
-    "signals_with_both": 238,
-    "agree": 103
+    "signals_with_both": 278,
+    "agree": 124
   },
   "breakdowns": {
     "Screen vs control": {
@@ -308,10 +308,17 @@
     },
     {
       "cohort": "2026-11-22",
-      "through": "today",
+      "through": "2026-11-29",
       "cohort_ret_pct": 5.96,
       "control_ret_pct": 6.88,
       "spy_ret_pct": 5.58
+    },
+    {
+      "cohort": "2026-11-29",
+      "through": "today",
+      "cohort_ret_pct": 0.0,
+      "control_ret_pct": 0.0,
+      "spy_ret_pct": 0.0
     }
   ]
 }
