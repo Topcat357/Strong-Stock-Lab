@@ -558,3 +558,6 @@ signal_id,symbol,trigger_time,source,headlines_48h,news_tone,positive,negative,n
 2026-11-25-TRNO-c,NYSE:TRNO,2026-11-25T12:30:00-05:00,tradingview,1,negative,0,1,0,Terreno launches up to $1B at-the-market share offering
 2026-11-25-PBF-c,NYSE:PBF,2026-11-25T13:30:00-05:00,tradingview,1,neutral,0,0,1,PBF listed in mid-cap energy quant-ratings roundup
 2026-11-25-BBT-c,NYSE:BBT,2026-11-25T13:30:00-05:00,tradingview,0,none,0,0,0,
+2026-11-30-CXT-c,NYSE:CXT,2026-11-27T11:30:00-05:00,massive,0,none,0,0,0,
+2026-11-30-FIGS-c,NYSE:FIGS,2026-11-30T09:30:00-05:00,massive,0,none,0,0,0,
+2026-11-30-LFST-c,NASDAQ:LFST,2026-11-30T11:30:00-05:00,massive,0,none,0,0,0,

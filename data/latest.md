@@ -1,36 +1,26 @@
-# Strong-Stock Lab: 2026-11-27
+# Strong-Stock Lab: 2026-11-30
 
-Light for 2026-11-30: **RED** (SPY below 200-day).
+Light for 2026-12-01: **RED** (SPY below 200-day).
 
-New signals: 2 · Open shadow trades: 6 · Closed so far: 275 · Setups waiting: 53
+New signals: 3 · Open shadow trades: 4 · Closed so far: 280 · Setups waiting: 69
 
 ## New signals
 
 | Symbol | Group | Entry | Action |
 |---|---|---|---|
-| AMPL | cohort | 17.50 | log_only |
-| AZTA | cohort | 48.62 | log_only |
+| CXT | control | 55.53 | control |
+| FIGS | cohort | 22.92 | log_only |
+| LFST | cohort | 13.90 | log_only |
 
 ## Setups waiting for an hourly trigger
 
 | Symbol | Group | Since | Why |
 |---|---|---|---|
 | UTZ | control | 2026-11-16 | ema20 |
-| INTA | cohort | 2026-11-24 | ema20 |
-| PUBM | cohort | 2026-11-24 | ema20 |
-| AMRX | cohort | 2026-11-24 | ema20 |
-| ZETA | cohort | 2026-11-24 | ema20 |
-| FIGS | cohort | 2026-11-24 | ema20 |
-| BBY | cohort | 2026-11-24 | ema20 |
-| NSP | cohort | 2026-11-24 | ema20 |
-| BBNX | control | 2026-11-24 | ema20 |
-| OZK | control | 2026-11-24 | ema20 |
-| NP | control | 2026-11-24 | ema20 |
 | APPN | cohort | 2026-11-25 | ema20 |
 | ARHS | cohort | 2026-11-25 | ema20 |
 | PRCH | cohort | 2026-11-25 | ema20 |
 | MGNI | cohort | 2026-11-25 | ema20 |
-| LFST | cohort | 2026-11-25 | ema20 |
 | TBBB | cohort | 2026-11-25 | ema20 |
 | IBTA | cohort | 2026-11-25 | ema20 |
 | TENB | cohort | 2026-11-25 | ema20 |
@@ -44,7 +34,6 @@ New signals: 2 · Open shadow trades: 6 · Closed so far: 275 · Setups waiting:
 | MCB | control | 2026-11-25 | ema20 |
 | BBT | control | 2026-11-25 | ema20 |
 | LBRX | control | 2026-11-25 | ema20 |
-| CXT | control | 2026-11-25 | ema20 |
 | CDNA | cohort | 2026-11-27 | ema20 |
 | AMPL | cohort | 2026-11-27 | ema20 |
 | CERT | cohort | 2026-11-27 | ema20 |
@@ -68,3 +57,31 @@ New signals: 2 · Open shadow trades: 6 · Closed so far: 275 · Setups waiting:
 | WMG | control | 2026-11-27 | ema20 |
 | TIC | control | 2026-11-27 | ema20 |
 | MO | control | 2026-11-27 | ema20 |
+| INTA | cohort | 2026-11-30 | ema20 |
+| ETON | cohort | 2026-11-30 | ema20 |
+| BOX | cohort | 2026-11-30 | ema20 |
+| NWL | cohort | 2026-11-30 | ema20 |
+| ARDT | cohort | 2026-11-30 | ema20 |
+| ECO | cohort | 2026-11-30 | ema20 |
+| AMRX | cohort | 2026-11-30 | ema20 |
+| CCC | cohort | 2026-11-30 | rsi2+ema20 |
+| BWIN | cohort | 2026-11-30 | ema20 |
+| HNI | cohort | 2026-11-30 | ema20 |
+| PD | cohort | 2026-11-30 | rsi2 |
+| ZETA | cohort | 2026-11-30 | ema20 |
+| AVAH | cohort | 2026-11-30 | ema20 |
+| DOCU | cohort | 2026-11-30 | ema20 |
+| GTLB | cohort | 2026-11-30 | ema20 |
+| SBRA | control | 2026-11-30 | ema20 |
+| REPX | control | 2026-11-30 | ema20 |
+| CCI | control | 2026-11-30 | ema20 |
+| CHDN | control | 2026-11-30 | ema20 |
+| QTWO | control | 2026-11-30 | ema20 |
+| ESNT | control | 2026-11-30 | ema20 |
+| MYGN | control | 2026-11-30 | ema20 |
+| RNW | control | 2026-11-30 | ema20 |
+| RDN | control | 2026-11-30 | rsi2+ema20 |
+| ASAN | control | 2026-11-30 | ema20 |
+| MGEE | control | 2026-11-30 | ema20 |
+| CWT | control | 2026-11-30 | ema20 |
+| TXNM | control | 2026-11-30 | ema20 |
