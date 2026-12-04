@@ -1,4 +1,7 @@
-[15:39:27] Processing: ['2026-12-02']
-[15:39:40] Bars: 136 daily, 134 hourly
-[15:39:41] 2026-12-02: light yellow, 12 new setups, 8 open trades
-[15:42:05] News tags: 11 of 11 signals from Massive
+[05:45:09] Processing: ['2026-12-03']
+
+1 Failed download:
+['ATRC']: OperationalError('database is locked')
+[05:45:18] Bars: 126 daily, 124 hourly
+[05:45:18] 2026-12-03: light red, 23 new setups, 6 open trades
+[05:47:16] News tags: 9 of 9 signals from Massive
