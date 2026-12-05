@@ -39,3 +39,4 @@ date,spy_close,spy_sma50,spy_sma200,vix,breadth_pct,next_session,event_next,ligh
 2026-12-01,739.05,755.939,733.887,19.26,66.6667,2026-12-02,,yellow,SPY not above a rising 50/200 stack,v1
 2026-12-02,738.86,755.248,734.167,18.38,64.0719,2026-12-03,,yellow,SPY not above a rising 50/200 stack,v1
 2026-12-03,739.18,754.676,734.432,18.46,63.8723,2026-12-04,Jobs report,red,event: Jobs report,v1
+2026-12-04,728.08,753.894,734.65,21.67,64.0719,2026-12-07,,red,SPY below 200-day,v1

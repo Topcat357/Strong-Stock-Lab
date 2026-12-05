@@ -1,7 +1,7 @@
-[05:45:09] Processing: ['2026-12-03']
+[21:35:24] Processing: ['2026-12-04']
 
 1 Failed download:
-['ATRC']: OperationalError('database is locked')
-[05:45:18] Bars: 126 daily, 124 hourly
-[05:45:18] 2026-12-03: light red, 23 new setups, 6 open trades
-[05:47:16] News tags: 9 of 9 signals from Massive
+['HTGC']: OperationalError('database is locked')
+[21:35:35] Bars: 124 daily, 122 hourly
+[21:35:35] 2026-12-04: light red, 16 new setups, 2 open trades
+[21:37:08] News tags: 7 of 7 signals from Massive

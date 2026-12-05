@@ -592,3 +592,10 @@ signal_id,symbol,trigger_time,source,headlines_48h,news_tone,positive,negative,n
 2026-12-03-EXLS-c,NASDAQ:EXLS,2026-12-03T12:30:00-05:00,massive,0,none,0,0,0,
 2026-12-03-LFST-c,NASDAQ:LFST,2026-12-03T09:30:00-05:00,massive,0,none,0,0,0,
 2026-12-03-DOCU-c,NASDAQ:DOCU,2026-12-03T11:30:00-05:00,massive,2,neutral,0,0,2,Breakfast News: Nvidia's Huang Takes the Hot Seat
+2026-12-04-ATRC-c,NASDAQ:ATRC,2026-12-04T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-04-EPC-c,NYSE:EPC,2026-12-04T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-04-ESNT-c,NYSE:ESNT,2026-12-04T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-04-INTA-c,NASDAQ:INTA,2026-12-04T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-04-PUBM-c,NASDAQ:PUBM,2026-12-04T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-04-QTWO-c,NYSE:QTWO,2026-12-04T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-04-CWT-c,NYSE:CWT,2026-12-04T14:30:00-05:00,massive,0,none,0,0,0,
