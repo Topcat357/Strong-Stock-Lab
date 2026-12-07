@@ -1,6 +1,6 @@
 # Strong-Stock Lab report, 2026-12-06
 
-News sources agree on 124 of 278 signals tagged by both.
+News sources agree on 145 of 318 signals tagged by both.
 
 320 closed and 2 open shadow trades.
 
@@ -71,4 +71,5 @@ News sources agree on 124 of 278 signals tagged by both.
 | 2026-11-08 | 2026-11-15 | 1.3 | 1.49 | 2.59 |
 | 2026-11-15 | 2026-11-22 | -6.69 | -7.89 | -8.56 |
 | 2026-11-22 | 2026-11-29 | 6.1 | 6.88 | 5.58 |
-| 2026-11-29 | today | 3.53 | 3.41 | -0.03 |
+| 2026-11-29 | 2026-12-06 | 3.53 | 3.41 | -0.03 |
+| 2026-12-06 | today | 0.0 | 0.0 | 0.0 |
