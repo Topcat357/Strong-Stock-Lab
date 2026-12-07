@@ -1,5 +1,7 @@
 
 1 Failed download:
-['AAOI']: OperationalError('database is locked')
-[22:02:37] Wrote data/report_latest.md
-cohort_2026-11-29.csv already exists; past cohorts are never rebuilt (use --force today only).
+['COLB']: OperationalError('database is locked')
+[19:16:36] Wrote data/report_latest.md
+[19:16:37] Universe: 2062 stocks
+[19:16:37] Liquid: 1446; first pass: 173
+[19:16:46] Saved cohort_2026-12-06.csv: 60 cohort + 60 control

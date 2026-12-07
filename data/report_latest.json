@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-29T22:02-05:00",
+  "as_of": "2026-12-06T19:16-05:00",
   "news_source_agreement": {
     "signals_with_both": 278,
     "agree": 124
@@ -7,28 +7,28 @@
   "breakdowns": {
     "Screen vs control": {
       "cohort": {
-        "trades": 184,
-        "win_rate_pct": 51.6,
-        "avg_r": -0.01,
+        "trades": 212,
+        "win_rate_pct": 54.7,
+        "avg_r": 0.04,
         "avg_win_r": 0.71,
         "avg_loss_r": -0.77,
-        "avg_ret_pct": 0.06,
-        "avg_spy_ret_pct": -0.2,
+        "avg_ret_pct": 0.24,
+        "avg_spy_ret_pct": -0.13,
         "avg_days": 1.8,
-        "avg_mfe_r": 0.7,
-        "avg_mae_r": -0.74
+        "avg_mfe_r": 0.72,
+        "avg_mae_r": -0.72
       },
       "control": {
-        "trades": 91,
-        "win_rate_pct": 59.3,
-        "avg_r": 0.08,
-        "avg_win_r": 0.52,
+        "trades": 108,
+        "win_rate_pct": 60.2,
+        "avg_r": 0.14,
+        "avg_win_r": 0.61,
         "avg_loss_r": -0.56,
         "avg_ret_pct": 0.07,
-        "avg_spy_ret_pct": -0.31,
+        "avg_spy_ret_pct": -0.2,
         "avg_days": 1.8,
-        "avg_mfe_r": 0.56,
-        "avg_mae_r": -0.47
+        "avg_mfe_r": 0.61,
+        "avg_mae_r": -0.46
       }
     },
     "Cohort by light": {
@@ -45,28 +45,28 @@
         "avg_mae_r": -0.47
       },
       "yellow": {
-        "trades": 123,
-        "win_rate_pct": 43.9,
-        "avg_r": -0.1,
-        "avg_win_r": 0.79,
-        "avg_loss_r": -0.81,
-        "avg_ret_pct": -0.34,
-        "avg_spy_ret_pct": -0.49,
-        "avg_days": 1.9,
+        "trades": 137,
+        "win_rate_pct": 47.4,
+        "avg_r": -0.07,
+        "avg_win_r": 0.77,
+        "avg_loss_r": -0.83,
+        "avg_ret_pct": -0.18,
+        "avg_spy_ret_pct": -0.47,
+        "avg_days": 1.8,
         "avg_mfe_r": 0.75,
-        "avg_mae_r": -0.85
+        "avg_mae_r": -0.82
       },
       "red": {
-        "trades": 42,
+        "trades": 56,
         "win_rate_pct": 71.4,
-        "avg_r": 0.23,
-        "avg_win_r": 0.58,
-        "avg_loss_r": -0.66,
-        "avg_ret_pct": 0.98,
-        "avg_spy_ret_pct": 0.94,
-        "avg_days": 1.6,
-        "avg_mfe_r": 0.64,
-        "avg_mae_r": -0.54
+        "avg_r": 0.26,
+        "avg_win_r": 0.62,
+        "avg_loss_r": -0.64,
+        "avg_ret_pct": 1.16,
+        "avg_spy_ret_pct": 0.92,
+        "avg_days": 1.8,
+        "avg_mfe_r": 0.7,
+        "avg_mae_r": -0.56
       }
     },
     "Cohort by action": {
@@ -83,75 +83,75 @@
         "avg_mae_r": -0.47
       },
       "take_half": {
-        "trades": 39,
-        "win_rate_pct": 38.5,
-        "avg_r": -0.22,
-        "avg_win_r": 0.89,
-        "avg_loss_r": -0.92,
-        "avg_ret_pct": -0.9,
-        "avg_spy_ret_pct": -0.83,
-        "avg_days": 1.9,
-        "avg_mfe_r": 0.74,
-        "avg_mae_r": -1.03
+        "trades": 43,
+        "win_rate_pct": 41.9,
+        "avg_r": -0.23,
+        "avg_win_r": 0.78,
+        "avg_loss_r": -0.96,
+        "avg_ret_pct": -1.12,
+        "avg_spy_ret_pct": -0.75,
+        "avg_days": 1.8,
+        "avg_mfe_r": 0.7,
+        "avg_mae_r": -1.0
       },
       "skip": {
-        "trades": 84,
-        "win_rate_pct": 46.4,
-        "avg_r": -0.05,
-        "avg_win_r": 0.76,
-        "avg_loss_r": -0.75,
-        "avg_ret_pct": -0.08,
-        "avg_spy_ret_pct": -0.34,
-        "avg_days": 1.9,
-        "avg_mfe_r": 0.76,
-        "avg_mae_r": -0.77
+        "trades": 94,
+        "win_rate_pct": 50.0,
+        "avg_r": 0.01,
+        "avg_win_r": 0.77,
+        "avg_loss_r": -0.76,
+        "avg_ret_pct": 0.26,
+        "avg_spy_ret_pct": -0.35,
+        "avg_days": 1.8,
+        "avg_mfe_r": 0.78,
+        "avg_mae_r": -0.74
       },
       "log_only": {
-        "trades": 42,
+        "trades": 56,
         "win_rate_pct": 71.4,
-        "avg_r": 0.23,
-        "avg_win_r": 0.58,
-        "avg_loss_r": -0.66,
-        "avg_ret_pct": 0.98,
-        "avg_spy_ret_pct": 0.94,
-        "avg_days": 1.6,
-        "avg_mfe_r": 0.64,
-        "avg_mae_r": -0.54
+        "avg_r": 0.26,
+        "avg_win_r": 0.62,
+        "avg_loss_r": -0.64,
+        "avg_ret_pct": 1.16,
+        "avg_spy_ret_pct": 0.92,
+        "avg_days": 1.8,
+        "avg_mfe_r": 0.7,
+        "avg_mae_r": -0.56
       }
     },
     "Cohort by exit": {
       "target": {
-        "trades": 16,
+        "trades": 19,
         "win_rate_pct": 100.0,
-        "avg_r": 2.13,
-        "avg_win_r": 2.13,
+        "avg_r": 2.17,
+        "avg_win_r": 2.17,
         "avg_loss_r": null,
-        "avg_ret_pct": 4.88,
-        "avg_spy_ret_pct": -0.1,
+        "avg_ret_pct": 5.82,
+        "avg_spy_ret_pct": -0.2,
         "avg_days": 2.1,
-        "avg_mfe_r": 2.84,
-        "avg_mae_r": -0.3
+        "avg_mfe_r": 2.97,
+        "avg_mae_r": -0.36
       },
       "stop": {
-        "trades": 60,
+        "trades": 64,
         "win_rate_pct": 0.0,
-        "avg_r": -1.06,
+        "avg_r": -1.08,
         "avg_win_r": null,
-        "avg_loss_r": -1.06,
-        "avg_ret_pct": -3.79,
-        "avg_spy_ret_pct": -1.34,
+        "avg_loss_r": -1.08,
+        "avg_ret_pct": -4.01,
+        "avg_spy_ret_pct": -1.14,
         "avg_days": 2.3,
         "avg_mfe_r": 0.6,
-        "avg_mae_r": -1.8
+        "avg_mae_r": -1.85
       },
       "rsi2_strength": {
-        "trades": 108,
-        "win_rate_pct": 73.1,
+        "trades": 129,
+        "win_rate_pct": 75.2,
         "avg_r": 0.27,
         "avg_win_r": 0.42,
-        "avg_loss_r": -0.16,
-        "avg_ret_pct": 1.48,
-        "avg_spy_ret_pct": 0.43,
+        "avg_loss_r": -0.17,
+        "avg_ret_pct": 1.53,
+        "avg_spy_ret_pct": 0.37,
         "avg_days": 1.5,
         "avg_mfe_r": 0.45,
         "avg_mae_r": -0.22
@@ -162,54 +162,54 @@
     },
     "Cohort by setup type": {
       "rsi2": {
-        "trades": 61,
-        "win_rate_pct": 54.1,
-        "avg_r": 0.14,
-        "avg_win_r": 0.92,
+        "trades": 67,
+        "win_rate_pct": 56.7,
+        "avg_r": 0.19,
+        "avg_win_r": 0.93,
         "avg_loss_r": -0.78,
-        "avg_ret_pct": 0.77,
-        "avg_spy_ret_pct": 0.08,
-        "avg_days": 2.1,
-        "avg_mfe_r": 0.79,
-        "avg_mae_r": -0.77
+        "avg_ret_pct": 1.02,
+        "avg_spy_ret_pct": 0.19,
+        "avg_days": 2.2,
+        "avg_mfe_r": 0.83,
+        "avg_mae_r": -0.75
       },
       "ema20": {
-        "trades": 151,
-        "win_rate_pct": 47.7,
-        "avg_r": -0.07,
-        "avg_win_r": 0.67,
-        "avg_loss_r": -0.75,
-        "avg_ret_pct": -0.29,
-        "avg_spy_ret_pct": -0.33,
+        "trades": 173,
+        "win_rate_pct": 50.9,
+        "avg_r": -0.04,
+        "avg_win_r": 0.66,
+        "avg_loss_r": -0.76,
+        "avg_ret_pct": -0.14,
+        "avg_spy_ret_pct": -0.29,
         "avg_days": 1.7,
-        "avg_mfe_r": 0.67,
-        "avg_mae_r": -0.76
+        "avg_mfe_r": 0.68,
+        "avg_mae_r": -0.74
       },
       "down_streak": {
-        "trades": 27,
-        "win_rate_pct": 48.1,
-        "avg_r": 0.07,
-        "avg_win_r": 0.89,
+        "trades": 29,
+        "win_rate_pct": 51.7,
+        "avg_r": 0.11,
+        "avg_win_r": 0.85,
         "avg_loss_r": -0.69,
-        "avg_ret_pct": 0.96,
-        "avg_spy_ret_pct": -0.1,
+        "avg_ret_pct": 1.17,
+        "avg_spy_ret_pct": -0.07,
         "avg_days": 2.0,
         "avg_mfe_r": 0.74,
-        "avg_mae_r": -0.84
+        "avg_mae_r": -0.81
       }
     },
     "Cohort by news (48h before trigger)": {
       "positive": {
-        "trades": 48,
-        "win_rate_pct": 37.5,
-        "avg_r": -0.24,
-        "avg_win_r": 0.65,
+        "trades": 52,
+        "win_rate_pct": 42.3,
+        "avg_r": -0.2,
+        "avg_win_r": 0.59,
         "avg_loss_r": -0.78,
-        "avg_ret_pct": -0.62,
-        "avg_spy_ret_pct": -0.43,
+        "avg_ret_pct": -0.4,
+        "avg_spy_ret_pct": -0.34,
         "avg_days": 1.7,
-        "avg_mfe_r": 0.6,
-        "avg_mae_r": -0.81
+        "avg_mfe_r": 0.59,
+        "avg_mae_r": -0.77
       },
       "negative": {
         "trades": 3,
@@ -224,42 +224,42 @@
         "avg_mae_r": -0.35
       },
       "neutral": {
-        "trades": 13,
-        "win_rate_pct": 76.9,
-        "avg_r": 0.66,
-        "avg_win_r": 1.16,
-        "avg_loss_r": -1.03,
-        "avg_ret_pct": 3.84,
-        "avg_spy_ret_pct": 0.16,
-        "avg_days": 2.5,
-        "avg_mfe_r": 1.64,
-        "avg_mae_r": -0.97
+        "trades": 16,
+        "win_rate_pct": 75.0,
+        "avg_r": 0.79,
+        "avg_win_r": 1.34,
+        "avg_loss_r": -0.88,
+        "avg_ret_pct": 4.44,
+        "avg_spy_ret_pct": -0.05,
+        "avg_days": 2.4,
+        "avg_mfe_r": 1.73,
+        "avg_mae_r": -0.9
       },
       "none": {
-        "trades": 120,
-        "win_rate_pct": 55.0,
-        "avg_r": 0.03,
-        "avg_win_r": 0.67,
-        "avg_loss_r": -0.75,
-        "avg_ret_pct": -0.05,
-        "avg_spy_ret_pct": -0.17,
+        "trades": 141,
+        "win_rate_pct": 57.4,
+        "avg_r": 0.04,
+        "avg_win_r": 0.65,
+        "avg_loss_r": -0.77,
+        "avg_ret_pct": 0.04,
+        "avg_spy_ret_pct": -0.09,
         "avg_days": 1.8,
-        "avg_mfe_r": 0.65,
-        "avg_mae_r": -0.7
+        "avg_mfe_r": 0.66,
+        "avg_mae_r": -0.69
       }
     },
     "By rule version": {
       "v1": {
-        "trades": 184,
-        "win_rate_pct": 51.6,
-        "avg_r": -0.01,
+        "trades": 212,
+        "win_rate_pct": 54.7,
+        "avg_r": 0.04,
         "avg_win_r": 0.71,
         "avg_loss_r": -0.77,
-        "avg_ret_pct": 0.06,
-        "avg_spy_ret_pct": -0.2,
+        "avg_ret_pct": 0.24,
+        "avg_spy_ret_pct": -0.13,
         "avg_days": 1.8,
-        "avg_mfe_r": 0.7,
-        "avg_mae_r": -0.74
+        "avg_mfe_r": 0.72,
+        "avg_mae_r": -0.72
       }
     }
   },
@@ -267,58 +267,58 @@
     {
       "cohort": "2026-10-11",
       "through": "2026-10-18",
-      "cohort_ret_pct": -5.79,
+      "cohort_ret_pct": -5.85,
       "control_ret_pct": -1.94,
       "spy_ret_pct": -1.97
     },
     {
       "cohort": "2026-10-18",
       "through": "2026-10-25",
-      "cohort_ret_pct": 4.85,
+      "cohort_ret_pct": 4.91,
       "control_ret_pct": 1.33,
       "spy_ret_pct": -0.43
     },
     {
       "cohort": "2026-10-25",
       "through": "2026-11-01",
-      "cohort_ret_pct": -0.05,
+      "cohort_ret_pct": -0.04,
       "control_ret_pct": 1.32,
       "spy_ret_pct": -0.56
     },
     {
       "cohort": "2026-11-01",
       "through": "2026-11-08",
-      "cohort_ret_pct": -3.08,
+      "cohort_ret_pct": -3.13,
       "control_ret_pct": 0.53,
       "spy_ret_pct": -2.7
     },
     {
       "cohort": "2026-11-08",
       "through": "2026-11-15",
-      "cohort_ret_pct": 1.27,
+      "cohort_ret_pct": 1.3,
       "control_ret_pct": 1.49,
       "spy_ret_pct": 2.59
     },
     {
       "cohort": "2026-11-15",
       "through": "2026-11-22",
-      "cohort_ret_pct": -6.73,
+      "cohort_ret_pct": -6.69,
       "control_ret_pct": -7.89,
       "spy_ret_pct": -8.56
     },
     {
       "cohort": "2026-11-22",
       "through": "2026-11-29",
-      "cohort_ret_pct": 5.96,
+      "cohort_ret_pct": 6.1,
       "control_ret_pct": 6.88,
       "spy_ret_pct": 5.58
     },
     {
       "cohort": "2026-11-29",
       "through": "today",
-      "cohort_ret_pct": 0.0,
-      "control_ret_pct": 0.0,
-      "spy_ret_pct": 0.0
+      "cohort_ret_pct": 3.53,
+      "control_ret_pct": 3.41,
+      "spy_ret_pct": -0.03
     }
   ]
 }
