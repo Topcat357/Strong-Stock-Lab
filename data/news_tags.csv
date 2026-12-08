@@ -639,3 +639,8 @@ signal_id,symbol,trigger_time,source,headlines_48h,news_tone,positive,negative,n
 2026-12-04-PUBM-c,NASDAQ:PUBM,2026-12-04T09:30:00-05:00,tradingview,0,none,0,0,0,
 2026-12-04-INTA-c,NASDAQ:INTA,2026-12-04T09:30:00-05:00,tradingview,0,none,0,0,0,
 2026-12-04-QTWO-c,NYSE:QTWO,2026-12-04T09:30:00-05:00,tradingview,0,none,0,0,0,
+2026-12-07-AVTR-c,NYSE:AVTR,2026-12-07T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-07-MGNI-c,NASDAQ:MGNI,2026-12-07T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-07-ARDT-c,NYSE:ARDT,2026-12-07T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-07-CDNA-c,NASDAQ:CDNA,2026-12-07T12:30:00-05:00,massive,1,positive,1,0,0,CareDx: 3 Key Takeaways for Long-Term Investors
+2026-12-07-LFST-c,NASDAQ:LFST,2026-12-07T12:30:00-05:00,massive,0,none,0,0,0,

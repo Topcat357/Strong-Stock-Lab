@@ -1,7 +1,7 @@
-[21:35:24] Processing: ['2026-12-04']
+[01:50:58] Processing: ['2026-12-07']
 
 1 Failed download:
-['HTGC']: OperationalError('database is locked')
-[21:35:35] Bars: 124 daily, 122 hourly
-[21:35:35] 2026-12-04: light red, 16 new setups, 2 open trades
-[21:37:08] News tags: 7 of 7 signals from Massive
+['AMN']: OperationalError('database is locked')
+[01:51:06] Bars: 143 daily, 141 hourly
+[01:51:07] 2026-12-07: light red, 28 new setups, 2 open trades
+[01:52:13] News tags: 5 of 5 signals from Massive
