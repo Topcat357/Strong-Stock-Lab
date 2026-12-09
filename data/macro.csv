@@ -41,3 +41,4 @@ date,spy_close,spy_sma50,spy_sma200,vix,breadth_pct,next_session,event_next,ligh
 2026-12-03,739.18,754.676,734.432,18.46,63.8723,2026-12-04,Jobs report,red,event: Jobs report,v1
 2026-12-04,728.08,753.894,734.65,21.67,64.0719,2026-12-07,,red,SPY below 200-day,v1
 2026-12-07,721.14,752.89,734.808,23.26,60.9562,2026-12-08,,red,SPY below 200-day,v1
+2026-12-08,724.36,752.065,735.018,21.83,58.3665,2026-12-09,FOMC,red,SPY below 200-day; event: FOMC,v1

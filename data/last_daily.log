@@ -1,7 +1,4 @@
-[01:50:58] Processing: ['2026-12-07']
-
-1 Failed download:
-['AMN']: OperationalError('database is locked')
-[01:51:06] Bars: 143 daily, 141 hourly
-[01:51:07] 2026-12-07: light red, 28 new setups, 2 open trades
-[01:52:13] News tags: 5 of 5 signals from Massive
+[23:57:45] Processing: ['2026-12-08']
+[23:57:55] Bars: 140 daily, 138 hourly
+[23:57:55] 2026-12-08: light red, 13 new setups, 4 open trades
+[23:59:27] News tags: 7 of 7 signals from Massive
