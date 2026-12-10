@@ -42,3 +42,4 @@ date,spy_close,spy_sma50,spy_sma200,vix,breadth_pct,next_session,event_next,ligh
 2026-12-04,728.08,753.894,734.65,21.67,64.0719,2026-12-07,,red,SPY below 200-day,v1
 2026-12-07,721.14,752.89,734.808,23.26,60.9562,2026-12-08,,red,SPY below 200-day,v1
 2026-12-08,724.36,752.065,735.018,21.83,58.3665,2026-12-09,FOMC,red,SPY below 200-day; event: FOMC,v1
+2026-12-09,724.75,751.276,735.205,20.73,57.1713,2026-12-10,CPI,red,SPY below 200-day; event: CPI,v1

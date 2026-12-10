@@ -1,20 +1,16 @@
-# Strong-Stock Lab: 2026-12-08
+# Strong-Stock Lab: 2026-12-09
 
-Light for 2026-12-09: **RED** (SPY below 200-day; event: FOMC).
+Light for 2026-12-10: **RED** (SPY below 200-day; event: CPI).
 
-New signals: 7 · Open shadow trades: 4 · Closed so far: 330 · Setups waiting: 54
+New signals: 3 · Open shadow trades: 4 · Closed so far: 333 · Setups waiting: 53
 
 ## New signals
 
 | Symbol | Group | Entry | Action |
 |---|---|---|---|
-| VIA | cohort | 41.94 | log_only |
-| PD | cohort | 16.77 | log_only |
-| RSKD | cohort | 10.78 | log_only |
-| PRCH | cohort | 22.09 | log_only |
-| NIQ | cohort | 18.23 | log_only |
-| IBTA | cohort | 58.01 | log_only |
-| ESNT | control | 65.10 | control |
+| TBBB | cohort | 65.17 | log_only |
+| PLSE | cohort | 52.99 | log_only |
+| BMY | control | 63.08 | control |
 
 ## Setups waiting for an hourly trigger
 
@@ -22,23 +18,11 @@ New signals: 7 · Open shadow trades: 4 · Closed so far: 330 · Setups waiting:
 |---|---|---|---|
 | UTZ | control | 2026-11-16 | ema20 |
 | PSNL | cohort | 2026-11-27 | ema20 |
-| APPN | cohort | 2026-12-04 | ema20 |
-| TBBB | cohort | 2026-12-04 | ema20 |
-| ARHS | cohort | 2026-12-04 | rsi2 |
-| STGW | cohort | 2026-12-04 | ema20+down_streak |
-| HNI | cohort | 2026-12-04 | ema20 |
-| ZETA | cohort | 2026-12-04 | ema20 |
-| AMN | control | 2026-12-04 | ema20 |
-| GLOB | control | 2026-12-04 | ema20 |
-| RNW | control | 2026-12-04 | ema20 |
-| MGEE | control | 2026-12-04 | ema20 |
-| ZYME | control | 2026-12-04 | ema20 |
 | XNCR | cohort | 2026-12-07 | rsi2+ema20+down_streak |
 | ETON | cohort | 2026-12-07 | ema20 |
 | CBRL | cohort | 2026-12-07 | ema20 |
 | AZTA | cohort | 2026-12-07 | ema20 |
 | ABCL | cohort | 2026-12-07 | ema20 |
-| PLSE | cohort | 2026-12-07 | ema20 |
 | LFST | cohort | 2026-12-07 | ema20 |
 | DCTH | cohort | 2026-12-07 | ema20 |
 | FIGS | cohort | 2026-12-07 | ema20 |
@@ -73,4 +57,15 @@ New signals: 7 · Open shadow trades: 4 · Closed so far: 330 · Setups waiting:
 | AMRX | cohort | 2026-12-08 | ema20+down_streak |
 | ECO | cohort | 2026-12-08 | ema20 |
 | OPLN | control | 2026-12-08 | ema20 |
-| BMY | control | 2026-12-08 | ema20 |
+| CDNA | cohort | 2026-12-09 | ema20 |
+| AMPL | cohort | 2026-12-09 | ema20 |
+| APPN | cohort | 2026-12-09 | ema20 |
+| RSKD | cohort | 2026-12-09 | ema20 |
+| INTA | cohort | 2026-12-09 | ema20 |
+| PLSE | cohort | 2026-12-09 | ema20 |
+| DOCU | cohort | 2026-12-09 | ema20 |
+| OSPN | cohort | 2026-12-09 | ema20 |
+| STGW | cohort | 2026-12-09 | rsi2+ema20 |
+| IBTA | cohort | 2026-12-09 | ema20 |
+| GTLB | cohort | 2026-12-09 | ema20 |
+| FLYW | cohort | 2026-12-09 | ema20+down_streak |
