@@ -656,3 +656,7 @@ signal_id,symbol,trigger_time,source,headlines_48h,news_tone,positive,negative,n
 2026-12-09-BMY-c,NYSE:BMY,2026-12-09T11:30:00-05:00,massive,4,positive,2,0,2,"CYTK Strikes $585M Commercialization Deal With Medison, Shares Down"
 2026-12-10-ETON-c,NASDAQ:ETON,2026-12-10T11:30:00-05:00,massive,4,positive,4,0,0,CBIO Stock Soars 52.2% in a Month: What's Next for the Biotech?
 2026-12-10-FLYW-c,NASDAQ:FLYW,2026-12-10T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-11-WAY-c,NASDAQ:WAY,2026-12-10T15:30:00-05:00,massive,0,none,0,0,0,
+2026-12-11-CERT-c,NASDAQ:CERT,2026-12-11T10:30:00-05:00,massive,0,none,0,0,0,
+2026-12-11-ARHS-c,NASDAQ:ARHS,2026-12-11T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-11-GM-c,NASDAQ:GM,2026-12-11T10:30:00-05:00,massive,3,positive,2,0,1,General Motors vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?
