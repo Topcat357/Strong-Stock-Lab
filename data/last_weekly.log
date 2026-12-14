@@ -1,4 +1,2 @@
-[19:16:38] Wrote data/report_latest.md
-[19:16:39] Universe: 2085 stocks
-[19:16:39] Liquid: 1453; first pass: 161
-[19:16:52] Saved cohort_2026-12-13.csv: 60 cohort + 60 control
+[19:18:40] Wrote data/report_latest.md
+cohort_2026-12-13.csv already exists; past cohorts are never rebuilt (use --force today only).
