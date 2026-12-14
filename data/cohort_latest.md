@@ -1,4 +1,4 @@
-# Cohort 2026-12-13
+# Cohort 2026-12-14
 
 60 strong stocks out of 1453 liquid US stocks (rules v1). 60 control stocks.
 
