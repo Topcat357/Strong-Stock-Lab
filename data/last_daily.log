@@ -1,4 +1,7 @@
-[05:41:14] Processing: ['2026-12-11']
-[05:41:20] Bars: 124 daily, 122 hourly
-[05:41:21] 2026-12-11: light red, 18 new setups, 5 open trades
-[05:42:13] News tags: 4 of 4 signals from Massive
+[10:02:19] Processing: ['2026-12-14']
+
+1 Failed download:
+['CBLL']: OperationalError('database is locked')
+[10:02:26] Bars: 148 daily, 146 hourly
+[10:02:27] 2026-12-14: light red, 37 new setups, 10 open trades
+[10:04:40] News tags: 10 of 10 signals from Massive
