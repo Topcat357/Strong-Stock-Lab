@@ -2,22 +2,7 @@
 
 Light for 2026-12-15: **RED** (SPY below 200-day).
 
-New signals: 10 · Open shadow trades: 10 · Closed so far: 343 · Setups waiting: 78
-
-## New signals
-
-| Symbol | Group | Entry | Action |
-|---|---|---|---|
-| ARDT | cohort | 17.04 | log_only |
-| DCTH | cohort | 20.89 | log_only |
-| FIGS | cohort | 22.15 | log_only |
-| INTA | cohort | 42.18 | log_only |
-| AZTA | cohort | 46.54 | log_only |
-| TRUP | cohort | 38.21 | log_only |
-| NATL | control | 49.93 | control |
-| DINO | control | 83.56 | control |
-| XERS | cohort | 19.23 | log_only |
-| VIA | cohort | 42.19 | log_only |
+New signals: 0 · Open shadow trades: 10 · Closed so far: 343 · Setups waiting: 78
 
 ## Setups waiting for an hourly trigger
 
