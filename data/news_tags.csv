@@ -701,3 +701,36 @@ signal_id,symbol,trigger_time,source,headlines_48h,news_tone,positive,negative,n
 2026-12-15-IBTA-c,NYSE:IBTA,2026-12-15T09:30:00-05:00,massive,0,none,0,0,0,
 2026-12-15-CBLL-c,NASDAQ:CBLL,2026-12-15T13:30:00-05:00,massive,0,none,0,0,0,
 2026-12-15-VVX-c,NYSE:VVX,2026-12-15T12:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-CTSH-c,NASDAQ:CTSH,2026-12-15T15:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-TRLV-c,NYSE:TRLV,2026-12-15T15:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-AVAH-c,NASDAQ:AVAH,2026-12-16T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-ECO-c,NYSE:ECO,2026-12-16T11:30:00-05:00,massive,1,positive,1,0,0,"Buy the Dip in These Shipping Stocks Following Their Massive Dividends: ECO, INS"
+2026-12-16-GM-c,NASDAQ:GM,2026-12-16T09:30:00-05:00,massive,6,neutral,2,2,2,Can Tesla's EU-Wide FSD Approval Fuel Its Growth Ambitions?
+2026-12-16-PRCH-c,NASDAQ:PRCH,2026-12-16T12:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-QNST-c,NASDAQ:QNST,2026-12-16T12:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-BWIN-c,NASDAQ:BWIN,2026-12-16T11:30:00-05:00,massive,1,neutral,0,0,1,"Halper Sadeh LLC is Investigating Whether NUS, BWIN, TRMK, CCC are Obtaining Fai"
+2026-12-16-DFIN-c,NYSE:DFIN,2026-12-16T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-STGW-c,NASDAQ:STGW,2026-12-16T12:30:00-05:00,massive,1,neutral,0,0,1,3 Hotchkis & Wiley Mutual Funds for Disciplined Value Investing
+2026-12-16-EXLS-c,NASDAQ:EXLS,2026-12-16T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-JJSF-c,NASDAQ:JJSF,2026-12-16T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-HHH-c,NYSE:HHH,2026-12-16T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-LIND-c,NASDAQ:LIND,2026-12-16T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-EXPO-c,NASDAQ:EXPO,2026-12-16T12:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-TRUP-c,NASDAQ:TRUP,2026-12-16T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-16-AVPT-c,NASDAQ:AVPT,2026-12-16T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-APPN-c,NASDAQ:APPN,2026-12-16T15:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-AMPL-c,NASDAQ:AMPL,2026-12-17T14:30:00-05:00,massive,1,negative,0,1,0,AYI vs. AMPL: Which Stock Is the Better Value Option?
+2026-12-17-RSKD-c,NYSE:RSKD,2026-12-17T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-PAYS-c,NASDAQ:PAYS,2026-12-17T12:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-ZETA-c,NYSE:ZETA,2026-12-17T12:30:00-05:00,massive,2,positive,2,0,0,Zeta Global Stock Surges 91% in Six Months: Is it Still a Buy?
+2026-12-17-PAY-c,NYSE:PAY,2026-12-17T13:30:00-05:00,massive,1,positive,1,0,0,Here's Why Paymentus (PAY) is a Strong Momentum Stock
+2026-12-17-CODI-c,NYSE:CODI,2026-12-17T10:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-VZ-c,NYSE:VZ,2026-12-17T10:30:00-05:00,massive,7,positive,2,1,4,Can AT&T's Open RAN Milestone Boost Its Wireless Network Performance?
+2026-12-17-RDNT-c,NASDAQ:RDNT,2026-12-17T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-BALL-c,NYSE:BALL,2026-12-17T12:30:00-05:00,massive,1,neutral,0,0,1,"U.S. Boiler, Heat Exchanger, Tank and Can Manufacturing Industry Revenue Forecas"
+2026-12-17-BOX-c,NYSE:BOX,2026-12-17T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-CON-c,NYSE:CON,2026-12-17T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-VIA-c,NYSE:VIA,2026-12-17T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-FIGS-c,NYSE:FIGS,2026-12-17T14:30:00-05:00,massive,1,positive,1,0,0,Should You Buy or Hold Dollar Tree Stock After Q3 Earnings?
+2026-12-17-TBBB-c,NYSE:TBBB,2026-12-17T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-17-CTSH-c,NASDAQ:CTSH,2026-12-17T13:30:00-05:00,massive,0,none,0,0,0,
