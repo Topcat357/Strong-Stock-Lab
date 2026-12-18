@@ -1,8 +1,4 @@
-[18:45:59] Processing: ['2026-12-16', '2026-12-17']
-
-1 Failed download:
-['APPN']: OperationalError('database is locked')
-[18:46:08] Bars: 134 daily, 132 hourly
-[18:46:09] 2026-12-16: light red, 11 new setups, 15 open trades
-[18:46:09] 2026-12-17: light red, 23 new setups, 14 open trades
-[18:53:26] News tags: 33 of 33 signals from Massive
+[18:49:05] Processing: ['2026-12-18']
+[18:49:17] Bars: 124 daily, 122 hourly
+[18:49:18] 2026-12-18: light red, 21 new setups, 10 open trades
+[18:53:54] News tags: 21 of 21 signals from Massive
