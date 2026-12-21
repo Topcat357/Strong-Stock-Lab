@@ -1,5 +1,2 @@
-
-1 Failed download:
-['CEVA']: OperationalError('database is locked')
-[19:22:33] Wrote data/report_latest.md
+[19:51:48] Wrote data/report_latest.md
 cohort_2026-12-20.csv already exists; past cohorts are never rebuilt (use --force today only).
