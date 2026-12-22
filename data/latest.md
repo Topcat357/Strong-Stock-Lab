@@ -2,33 +2,7 @@
 
 Light for 2026-12-21: **RED** (SPY below 200-day).
 
-New signals: 21 · Open shadow trades: 10 · Closed so far: 403 · Setups waiting: 37
-
-## New signals
-
-| Symbol | Group | Entry | Action |
-|---|---|---|---|
-| PUBM | cohort | 24.40 | log_only |
-| CHYM | cohort | 34.53 | log_only |
-| SIBN | cohort | 25.36 | log_only |
-| VCEL | cohort | 62.67 | log_only |
-| FLYW | cohort | 22.46 | log_only |
-| TENB | cohort | 57.68 | log_only |
-| IBTA | cohort | 56.04 | log_only |
-| APPN | cohort | 57.64 | log_only |
-| BRZE | cohort | 46.61 | log_only |
-| RSKD | cohort | 10.72 | log_only |
-| PLSE | cohort | 47.81 | log_only |
-| OSPN | cohort | 26.47 | log_only |
-| PAY | cohort | 36.17 | log_only |
-| TRUP | cohort | 38.74 | log_only |
-| CON | cohort | 44.13 | log_only |
-| CODI | control | 13.86 | control |
-| VZ | control | 49.44 | control |
-| CL | control | 94.86 | control |
-| PRM | control | 31.37 | control |
-| HHH | control | 72.23 | control |
-| KR | control | 68.50 | control |
+New signals: 0 · Open shadow trades: 10 · Closed so far: 403 · Setups waiting: 37
 
 ## Setups waiting for an hourly trigger
 
