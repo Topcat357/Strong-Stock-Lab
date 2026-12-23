@@ -795,3 +795,18 @@ signal_id,symbol,trigger_time,source,headlines_48h,news_tone,positive,negative,n
 2026-12-17-VZ-c,NYSE:VZ,2026-12-17T10:30:00-05:00,tradingview,9,neutral,4,1,4,Wolfe downgrades Verizon to Underperform as it wins Navy Federal contract
 2026-12-17-BOX-c,NYSE:BOX,2026-12-17T11:30:00-05:00,tradingview,1,neutral,0,0,1,Box CEO says AI agents will upend software built for humans
 2026-12-17-PAYS-c,NASDAQ:PAYS,2026-12-17T12:30:00-05:00,tradingview,1,neutral,0,0,1,Paysign named in small-cap financials momentum roundup
+2026-12-21-ECO-c,NYSE:ECO,2026-12-18T15:30:00-05:00,massive,0,none,0,0,0,
+2026-12-21-GDYN-c,NASDAQ:GDYN,2026-12-21T10:30:00-05:00,massive,1,neutral,0,0,1,Software ETFs to Buy as SaaSpocalypse Risk Returns Amid Rising Debt
+2026-12-21-U-c,NYSE:U,2026-12-21T09:30:00-05:00,massive,2,positive,2,0,0,Best Momentum Stock to Buy for December 21st
+2026-12-21-GTLB-c,NASDAQ:GTLB,2026-12-21T12:30:00-05:00,massive,0,none,0,0,0,
+2026-12-21-PD-c,NYSE:PD,2026-12-21T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-21-STGW-c,NASDAQ:STGW,2026-12-21T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-21-CODI-c,NYSE:CODI,2026-12-21T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-22-CELH-c,NASDAQ:CELH,2026-12-21T15:30:00-05:00,massive,0,none,0,0,0,
+2026-12-22-NIQ-c,NYSE:NIQ,2026-12-22T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-22-FIGS-c,NYSE:FIGS,2026-12-22T14:30:00-05:00,massive,2,positive,2,0,0,Tapestry's DTC Momentum Builds on Strong Customer Acquisition
+2026-12-22-DCTH-c,NASDAQ:DCTH,2026-12-22T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-22-TBBB-c,NYSE:TBBB,2026-12-22T11:30:00-05:00,massive,0,none,0,0,0,
+2026-12-22-EXLS-c,NASDAQ:EXLS,2026-12-22T14:30:00-05:00,massive,0,none,0,0,0,
+2026-12-22-RSKD-c,NYSE:RSKD,2026-12-22T09:30:00-05:00,massive,0,none,0,0,0,
+2026-12-22-RNG-c,NYSE:RNG,2026-12-22T14:30:00-05:00,massive,0,none,0,0,0,
