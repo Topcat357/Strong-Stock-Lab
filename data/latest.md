@@ -1,18 +1,21 @@
-# Strong-Stock Lab: 2026-12-23
+# Strong-Stock Lab: 2026-12-24
 
-Light for 2026-12-24: **RED** (SPY below 200-day).
+Light for 2026-12-28: **GREEN** (all clear).
 
-New signals: 5 · Open shadow trades: 7 · Closed so far: 426 · Setups waiting: 55
+New signals: 8 · Open shadow trades: 8 · Closed so far: 433 · Setups waiting: 49
 
 ## New signals
 
 | Symbol | Group | Entry | Action |
 |---|---|---|---|
-| KR | control | 68.45 | control |
-| CUZ | control | 29.43 | control |
-| CDNA | cohort | 81.49 | log_only |
-| QNST | cohort | 20.95 | log_only |
-| RNG | control | 71.04 | control |
+| FOSL | cohort | 7.78 | log_only |
+| PD | cohort | 16.74 | log_only |
+| EXPO | cohort | 94.49 | log_only |
+| CZR | control | 29.66 | control |
+| FIGS | cohort | 22.97 | log_only |
+| DCTH | cohort | 20.62 | log_only |
+| GPK | control | 10.69 | control |
+| RPD | control | 21.36 | control |
 
 ## Setups waiting for an hourly trigger
 
@@ -20,21 +23,6 @@ New signals: 5 · Open shadow trades: 7 · Closed so far: 426 · Setups waiting:
 |---|---|---|---|
 | UTZ | control | 2026-11-16 | ema20 |
 | PSNL | cohort | 2026-11-27 | ema20 |
-| ATRC | cohort | 2026-12-21 | ema20 |
-| ABCL | cohort | 2026-12-21 | ema20 |
-| FOSL | cohort | 2026-12-21 | ema20 |
-| PD | cohort | 2026-12-21 | ema20 |
-| PCOR | cohort | 2026-12-21 | ema20 |
-| BWIN | cohort | 2026-12-21 | ema20 |
-| ECO | cohort | 2026-12-21 | ema20 |
-| EXPO | cohort | 2026-12-21 | ema20 |
-| NAVN | cohort | 2026-12-21 | ema20 |
-| MO | control | 2026-12-21 | ema20 |
-| DFTX | control | 2026-12-21 | ema20 |
-| WAY | control | 2026-12-21 | ema20 |
-| GEHC | control | 2026-12-21 | ema20 |
-| CZR | control | 2026-12-21 | ema20 |
-| MBX | control | 2026-12-21 | rsi2+ema20+down_streak |
 | AMPL | cohort | 2026-12-22 | ema20 |
 | APPN | cohort | 2026-12-22 | ema20 |
 | ETON | cohort | 2026-12-22 | ema20 |
@@ -62,14 +50,23 @@ New signals: 5 · Open shadow trades: 7 · Closed so far: 426 · Setups waiting:
 | GTLB | cohort | 2026-12-23 | ema20 |
 | IBTA | cohort | 2026-12-23 | ema20 |
 | BILL | cohort | 2026-12-23 | ema20 |
-| FIGS | cohort | 2026-12-23 | ema20 |
 | MGNI | cohort | 2026-12-23 | ema20 |
 | CBLL | cohort | 2026-12-23 | ema20 |
 | NEO | cohort | 2026-12-23 | ema20 |
 | AVAH | cohort | 2026-12-23 | ema20 |
-| DCTH | cohort | 2026-12-23 | rsi2+ema20 |
 | PAY | cohort | 2026-12-23 | ema20 |
 | TRUP | cohort | 2026-12-23 | ema20 |
-| GPK | control | 2026-12-23 | ema20 |
-| RPD | control | 2026-12-23 | ema20 |
 | CUZ | control | 2026-12-23 | ema20 |
+| ATRC | cohort | 2026-12-24 | ema20 |
+| ABCL | cohort | 2026-12-24 | ema20 |
+| PCOR | cohort | 2026-12-24 | ema20 |
+| BWIN | cohort | 2026-12-24 | ema20 |
+| FIGS | cohort | 2026-12-24 | ema20 |
+| MO | control | 2026-12-24 | ema20 |
+| DFTX | control | 2026-12-24 | ema20 |
+| GPK | control | 2026-12-24 | ema20 |
+| WAY | control | 2026-12-24 | ema20 |
+| AOS | control | 2026-12-24 | ema20 |
+| RNG | control | 2026-12-24 | ema20 |
+| GEHC | control | 2026-12-24 | ema20 |
+| MBX | control | 2026-12-24 | ema20 |
