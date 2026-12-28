@@ -1,15 +1,15 @@
-# Strong-Stock Lab report, 2026-12-20
+# Strong-Stock Lab report, 2026-12-27
 
 News sources agree on 179 of 383 signals tagged by both.
 
-403 closed and 10 open shadow trades.
+433 closed and 8 open shadow trades.
 
 ## Screen vs control
 
 | | Trades | Win % | Avg R | Avg % | SPY % | Days |
 |---|---|---|---|---|---|---|
-| cohort | 274 | 55.5 | 0.06 | 0.24 | 0.11 | 1.8 |
-| control | 129 | 58.1 | 0.11 | 0.01 | 0.02 | 1.8 |
+| cohort | 293 | 54.6 | 0.04 | 0.19 | 0.18 | 1.8 |
+| control | 140 | 60.0 | 0.11 | 0.04 | 0.19 | 1.9 |
 
 ## Cohort by light
 
@@ -17,7 +17,7 @@ News sources agree on 179 of 383 signals tagged by both.
 |---|---|---|---|---|---|---|
 | green | 19 | 57.9 | 0.12 | 0.57 | -0.78 | 2.0 |
 | yellow | 137 | 47.4 | -0.07 | -0.18 | -0.47 | 1.8 |
-| red | 118 | 64.4 | 0.19 | 0.68 | 0.94 | 1.8 |
+| red | 137 | 61.3 | 0.14 | 0.51 | 0.97 | 1.8 |
 
 ## Cohort by action
 
@@ -26,39 +26,39 @@ News sources agree on 179 of 383 signals tagged by both.
 | take | 19 | 57.9 | 0.12 | 0.57 | -0.78 | 2.0 |
 | take_half | 43 | 41.9 | -0.23 | -1.12 | -0.75 | 1.8 |
 | skip | 94 | 50.0 | 0.01 | 0.26 | -0.35 | 1.8 |
-| log_only | 118 | 64.4 | 0.19 | 0.68 | 0.94 | 1.8 |
+| log_only | 137 | 61.3 | 0.14 | 0.51 | 0.97 | 1.8 |
 
 ## Cohort by exit
 
 | | Trades | Win % | Avg R | Avg % | SPY % | Days |
 |---|---|---|---|---|---|---|
 | target | 23 | 100.0 | 2.14 | 5.44 | 0.77 | 2.2 |
-| stop | 75 | 0.0 | -1.07 | -3.91 | -1.21 | 2.4 |
-| rsi2_strength | 176 | 73.3 | 0.26 | 1.33 | 0.59 | 1.5 |
+| stop | 78 | 0.0 | -1.07 | -3.9 | -1.13 | 2.4 |
+| rsi2_strength | 192 | 71.4 | 0.24 | 1.23 | 0.64 | 1.5 |
 | time_stop | 0 | | | | | |
 
 ## Cohort by setup type
 
 | | Trades | Win % | Avg R | Avg % | SPY % | Days |
 |---|---|---|---|---|---|---|
-| rsi2 | 85 | 57.6 | 0.19 | 0.88 | 0.49 | 2.2 |
-| ema20 | 227 | 52.9 | -0.0 | -0.04 | -0.04 | 1.7 |
-| down_streak | 41 | 58.5 | 0.16 | 0.91 | 0.67 | 2.0 |
+| rsi2 | 89 | 57.3 | 0.19 | 0.89 | 0.56 | 2.2 |
+| ema20 | 245 | 51.8 | -0.02 | -0.1 | 0.05 | 1.7 |
+| down_streak | 43 | 60.5 | 0.17 | 0.99 | 0.76 | 2.0 |
 
 ## Cohort by news (48h before trigger)
 
 | | Trades | Win % | Avg R | Avg % | SPY % | Days |
 |---|---|---|---|---|---|---|
-| positive | 60 | 46.7 | -0.16 | -0.26 | -0.1 | 1.7 |
+| positive | 64 | 46.9 | -0.16 | -0.26 | -0.05 | 1.7 |
 | negative | 5 | 60.0 | 0.08 | 0.25 | 0.98 | 2.2 |
-| neutral | 18 | 77.8 | 0.76 | 4.12 | 0.33 | 2.3 |
-| none | 191 | 56.0 | 0.06 | 0.04 | 0.14 | 1.8 |
+| neutral | 20 | 75.0 | 0.7 | 3.69 | 0.64 | 2.4 |
+| none | 204 | 54.9 | 0.04 | -0.01 | 0.19 | 1.8 |
 
 ## By rule version
 
 | | Trades | Win % | Avg R | Avg % | SPY % | Days |
 |---|---|---|---|---|---|---|
-| v1 | 274 | 55.5 | 0.06 | 0.24 | 0.11 | 1.8 |
+| v1 | 293 | 54.6 | 0.04 | 0.19 | 0.18 | 1.8 |
 
 ## Buy-and-hold by cohort
 
@@ -75,4 +75,4 @@ News sources agree on 179 of 383 signals tagged by both.
 | 2026-12-06 | 2026-12-13 | -4.22 | -4.04 | -3.13 |
 | 2026-12-13 | 2026-12-14 | -0.73 | -0.84 | -1.11 |
 | 2026-12-14 | 2026-12-20 | 4.92 | 4.6 | 4.3 |
-| 2026-12-20 | today | 0.0 | 0.0 | 0.0 |
+| 2026-12-20 | today | -0.14 | 0.31 | 1.77 |

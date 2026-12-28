@@ -1,66 +1,66 @@
-# Cohort 2026-12-20
+# Cohort 2026-12-27
 
-60 strong stocks out of 1472 liquid US stocks (rules v1). 60 control stocks.
+60 strong stocks out of 1457 liquid US stocks (rules v1). 60 control stocks.
 
 | # | Symbol | Name | Sector | Close | 6M % | Off high % |
 |---|---|---|---|---|---|---|
-| 1 | RCEL | Avita Medical, Inc. | Health Technology | 18.72 | 367 | 4.8 |
-| 2 | NTSK | Netskope, Inc. | Technology Services | 39.29 | 347 | 3.6 |
-| 3 | CDNA | CareDx, Inc. | Health Technology | 88.10 | 268 | 3.5 |
-| 4 | XNCR | Xencor, Inc. | Health Technology | 38.70 | 196 | 10.6 |
-| 5 | XERS | Xeris Biopharma Holdings, Inc. | Health Technology | 20.60 | 193 | 1.2 |
-| 6 | AMPL | Amplitude, Inc. | Technology Services | 19.20 | 193 | 6.5 |
-| 7 | VIA | Via Transportation, Inc. | Technology Services | 41.96 | 186 | 13.3 |
-| 8 | LIFE | Ethos Technologies Inc. | Technology Services | 45.06 | 183 | 9.8 |
-| 9 | GDYN | Grid Dynamics Holdings, Inc. | Technology Services | 15.59 | 158 | 1.1 |
-| 10 | APPN | Appian Corporation | Technology Services | 54.81 | 156 | 6.7 |
-| 11 | CRCT | Cricut, Inc. | Distribution Services | 10.51 | 138 | 1.4 |
-| 12 | BRZE | Braze, Inc. | Technology Services | 46.65 | 131 | 0.3 |
-| 13 | S | SentinelOne, Inc. | Technology Services | 34.01 | 131 | 2.0 |
-| 14 | ATRC | AtriCure, Inc. | Health Technology | 63.09 | 130 | 6.2 |
-| 15 | ETON | Eton Pharmaceuticals, Inc. | Health Technology | 74.02 | 122 | 0.6 |
-| 16 | RSKD | Riskified Ltd. | Technology Services | 10.80 | 119 | 3.0 |
-| 17 | AZTA | Azenta, Inc. | Health Services | 50.14 | 118 | 2.8 |
-| 18 | PUBM | PubMatic, Inc. | Technology Services | 24.21 | 113 | 2.2 |
-| 19 | TENB | Tenable Holdings, Inc. | Technology Services | 57.18 | 113 | 2.6 |
-| 20 | ZETA | Zeta Global Holdings Corp. | Technology Services | 38.92 | 109 | 0.3 |
-| 21 | ABCL | AbCellera Biologics Inc. | Health Technology | 11.71 | 109 | 22.0 |
-| 22 | FOSL | Fossil Group, Inc. | Consumer Durables | 8.70 | 107 | 17.5 |
-| 23 | SAIL | SailPoint, Inc. | Technology Services | 27.39 | 104 | 1.7 |
-| 24 | CHYM | Chime Financial, Inc. | Technology Services | 33.98 | 103 | 8.0 |
-| 25 | PAYS | Paysign, Inc. | Commercial Services | 14.94 | 101 | 7.5 |
-| 26 | GCT | GigaCloud Technology Inc | Distribution Services | 67.12 | 101 | 8.4 |
-| 27 | NIQ | NIQ Global Intelligence plc | Technology Services | 16.28 | 100 | 24.3 |
-| 28 | GTLB | GitLab Inc. | Technology Services | 51.44 | 97 | 12.1 |
-| 29 | ARDT | Ardent Health, Inc. | Health Services | 17.83 | 96 | 4.0 |
-| 30 | PRCH | Porch Group, Inc. | Finance | 23.87 | 95 | 1.3 |
-| 31 | IBTA | Ibotta, Inc. | Technology Services | 56.68 | 94 | 14.6 |
-| 32 | OSPN | OneSpan Inc. | Technology Services | 26.90 | 94 | 2.0 |
-| 33 | BILL | BILL Holdings, Inc. | Technology Services | 61.55 | 94 | 7.6 |
-| 34 | CERT | Certara, Inc. | Technology Services | 11.00 | 92 | 12.8 |
-| 35 | DOCU | DocuSign, Inc. | Technology Services | 80.64 | 92 | 13.6 |
-| 36 | PD | PagerDuty, Inc. | Technology Services | 16.31 | 91 | 9.7 |
-| 37 | U | Unity Software Inc. | Technology Services | 49.94 | 89 | 11.2 |
-| 38 | PCOR | Procore Technologies, Inc. | Technology Services | 74.85 | 88 | 9.8 |
-| 39 | BWIN | The Baldwin Insurance Group, Inc. | Finance | 32.23 | 87 | 1.5 |
-| 40 | FIGS | FIGS, Inc. | Consumer Non-Durables | 22.86 | 87 | 5.8 |
-| 41 | PLSE | Pulse Biosciences, Inc | Health Technology | 48.37 | 85 | 17.9 |
-| 42 | BOX | Box, Inc. | Technology Services | 45.36 | 84 | 11.2 |
-| 43 | MGNI | Magnite, Inc. | Technology Services | 32.88 | 81 | 2.5 |
-| 44 | CBLL | CeriBell, Inc. | Health Technology | 31.70 | 80 | 1.7 |
-| 45 | AVPT | AvePoint, Inc. | Technology Services | 19.29 | 79 | 0.5 |
-| 46 | NEO | NeoGenomics, Inc. | Health Services | 18.62 | 76 | 7.6 |
-| 47 | LFST | LifeStance Health Group, Inc. | Health Services | 15.15 | 76 | 3.3 |
-| 48 | IRWD | Ironwood Pharmaceuticals, Inc. | Health Technology | 6.28 | 75 | 2.5 |
-| 49 | AVAH | Aveanna Healthcare Holdings Inc. | Health Services | 13.20 | 73 | 10.3 |
-| 50 | DCTH | Delcath Systems, Inc. | Health Technology | 20.88 | 73 | 7.2 |
-| 51 | RDWR | Radware Ltd. | Electronic Technology | 47.50 | 70 | 4.5 |
-| 52 | PAY | Paymentus Holdings, Inc. | Commercial Services | 35.37 | 69 | 21.9 |
-| 53 | QNST | QuinStreet, Inc. | Commercial Services | 21.30 | 66 | 5.9 |
-| 54 | ECO | Okeanis Eco Tankers Corp. | Transportation | 82.59 | 65 | 19.5 |
-| 55 | LIND | Lindblad Expeditions Holdings Inc. | Consumer Services | 40.39 | 64 | 0.9 |
-| 56 | EXLS | ExlService Holdings, Inc. | Technology Services | 44.59 | 64 | 5.0 |
-| 57 | TRUP | Trupanion, Inc. | Finance | 38.61 | 63 | 3.5 |
-| 58 | EXPO | Exponent, Inc. | Industrial Services | 94.04 | 61 | 1.3 |
-| 59 | NAVN | Navan, Inc. | Technology Services | 34.04 | 59 | 2.5 |
-| 60 | FET | Forum Energy Technologies, Inc. | Industrial Services | 79.99 | 59 | 13.0 |
+| 1 | RCEL | Avita Medical, Inc. | Health Technology | 19.57 | 408 | 2.0 |
+| 2 | NTSK | Netskope, Inc. | Technology Services | 40.01 | 312 | 1.8 |
+| 3 | GDYN | Grid Dynamics Holdings, Inc. | Technology Services | 15.37 | 197 | 3.9 |
+| 4 | CDNA | CareDx, Inc. | Health Technology | 82.63 | 197 | 11.6 |
+| 5 | AMPL | Amplitude, Inc. | Technology Services | 19.17 | 183 | 6.7 |
+| 6 | XERS | Xeris Biopharma Holdings, Inc. | Health Technology | 20.79 | 176 | 2.4 |
+| 7 | VIA | Via Transportation, Inc. | Technology Services | 42.12 | 175 | 12.9 |
+| 8 | TLS | Telos Corporation | Technology Services | 11.48 | 174 | 4.9 |
+| 9 | APPN | Appian Corporation | Technology Services | 56.74 | 172 | 3.4 |
+| 10 | LIFE | Ethos Technologies Inc. | Technology Services | 46.43 | 156 | 7.1 |
+| 11 | CHPT | ChargePoint Holdings, Inc. | Producer Manufacturing | 12.75 | 149 | 6.9 |
+| 12 | XNCR | Xencor, Inc. | Health Technology | 36.72 | 148 | 15.2 |
+| 13 | CRCT | Cricut, Inc. | Distribution Services | 10.60 | 140 | 1.7 |
+| 14 | BRZE | Braze, Inc. | Technology Services | 46.69 | 133 | 0.3 |
+| 15 | S | SentinelOne, Inc. | Technology Services | 34.57 | 131 | 1.3 |
+| 16 | VSTM | Verastem, Inc. | Health Technology | 8.01 | 129 | 21.9 |
+| 17 | SAIL | SailPoint, Inc. | Technology Services | 28.02 | 122 | 3.0 |
+| 18 | RSKD | Riskified Ltd. | Technology Services | 10.74 | 119 | 3.9 |
+| 19 | PUBM | PubMatic, Inc. | Technology Services | 24.85 | 116 | 0.5 |
+| 20 | ATRC | AtriCure, Inc. | Health Technology | 60.19 | 113 | 10.5 |
+| 21 | AZTA | Azenta, Inc. | Health Services | 50.76 | 110 | 2.3 |
+| 22 | ZETA | Zeta Global Holdings Corp. | Technology Services | 37.25 | 109 | 5.3 |
+| 23 | GCT | GigaCloud Technology Inc | Distribution Services | 65.32 | 107 | 10.9 |
+| 24 | TENB | Tenable Holdings, Inc. | Technology Services | 56.62 | 106 | 3.6 |
+| 25 | PAYS | Paysign, Inc. | Commercial Services | 15.62 | 103 | 8.3 |
+| 26 | U | Unity Software Inc. | Technology Services | 53.49 | 103 | 4.8 |
+| 27 | FIGS | FIGS, Inc. | Consumer Non-Durables | 23.05 | 103 | 5.0 |
+| 28 | CERT | Certara, Inc. | Technology Services | 10.80 | 100 | 14.4 |
+| 29 | ETON | Eton Pharmaceuticals, Inc. | Health Technology | 69.28 | 98 | 8.1 |
+| 30 | OSPN | OneSpan Inc. | Technology Services | 26.38 | 96 | 5.3 |
+| 31 | PCOR | Procore Technologies, Inc. | Technology Services | 74.92 | 94 | 9.7 |
+| 32 | PD | PagerDuty, Inc. | Technology Services | 16.74 | 94 | 7.3 |
+| 33 | ARDT | Ardent Health, Inc. | Health Services | 18.04 | 93 | 2.9 |
+| 34 | MGNI | Magnite, Inc. | Technology Services | 33.27 | 92 | 1.9 |
+| 35 | FOSL | Fossil Group, Inc. | Consumer Durables | 7.95 | 90 | 24.6 |
+| 36 | GTLB | GitLab Inc. | Technology Services | 53.01 | 90 | 9.4 |
+| 37 | CHYM | Chime Financial, Inc. | Technology Services | 34.01 | 89 | 7.9 |
+| 38 | DOCU | DocuSign, Inc. | Technology Services | 80.84 | 88 | 13.4 |
+| 39 | BOX | Box, Inc. | Technology Services | 46.01 | 84 | 9.9 |
+| 40 | BILL | BILL Holdings, Inc. | Technology Services | 61.71 | 84 | 7.3 |
+| 41 | AVPT | AvePoint, Inc. | Technology Services | 19.00 | 83 | 3.1 |
+| 42 | PRCH | Porch Group, Inc. | Finance | 23.33 | 81 | 4.0 |
+| 43 | EXLS | ExlService Holdings, Inc. | Technology Services | 45.45 | 80 | 3.2 |
+| 44 | ECO | Okeanis Eco Tankers Corp. | Transportation | 89.93 | 77 | 12.3 |
+| 45 | IBTA | Ibotta, Inc. | Technology Services | 56.54 | 75 | 14.8 |
+| 46 | ANGX | Angel Studios, Inc. | Consumer Services | 5.13 | 75 | 10.8 |
+| 47 | RDWR | Radware Ltd. | Electronic Technology | 48.29 | 73 | 2.9 |
+| 48 | PAY | Paymentus Holdings, Inc. | Commercial Services | 36.07 | 70 | 20.4 |
+| 49 | CARS | Cars.com Inc. | Technology Services | 17.01 | 69 | 0.6 |
+| 50 | IRWD | Ironwood Pharmaceuticals, Inc. | Health Technology | 6.34 | 67 | 4.5 |
+| 51 | FET | Forum Energy Technologies, Inc. | Industrial Services | 82.26 | 67 | 10.6 |
+| 52 | PLSE | Pulse Biosciences, Inc | Health Technology | 44.61 | 66 | 24.3 |
+| 53 | TRUP | Trupanion, Inc. | Finance | 39.58 | 65 | 3.4 |
+| 54 | DCTH | Delcath Systems, Inc. | Health Technology | 20.22 | 64 | 10.2 |
+| 55 | EXPO | Exponent, Inc. | Industrial Services | 94.36 | 63 | 1.0 |
+| 56 | STGW | Stagwell Inc. | Commercial Services | 10.82 | 60 | 11.7 |
+| 57 | ADT | ADT Inc. | Commercial Services | 10.00 | 59 | 0.0 |
+| 58 | CBLL | CeriBell, Inc. | Health Technology | 31.10 | 59 | 3.7 |
+| 59 | QNST | QuinStreet, Inc. | Commercial Services | 20.99 | 57 | 7.3 |
+| 60 | FEIM | Frequency Electronics, Inc. | Electronic Technology | 96.79 | 57 | 10.0 |
