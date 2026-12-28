@@ -1,5 +1,2 @@
-
-1 Failed download:
-['AGNC']: OperationalError('database is locked')
-[19:22:49] Wrote data/report_latest.md
+[20:51:38] Wrote data/report_latest.md
 cohort_2026-12-27.csv already exists; past cohorts are never rebuilt (use --force today only).
