@@ -1,21 +1,14 @@
-# Strong-Stock Lab: 2026-12-24
+# Strong-Stock Lab: 2026-12-28
 
-Light for 2026-12-28: **GREEN** (all clear).
+Light for 2026-12-29: **GREEN** (all clear).
 
-New signals: 8 · Open shadow trades: 8 · Closed so far: 433 · Setups waiting: 49
+New signals: 1 · Open shadow trades: 3 · Closed so far: 439 · Setups waiting: 62
 
 ## New signals
 
 | Symbol | Group | Entry | Action |
 |---|---|---|---|
-| FOSL | cohort | 7.78 | log_only |
-| PD | cohort | 16.74 | log_only |
-| EXPO | cohort | 94.49 | log_only |
-| CZR | control | 29.66 | control |
-| FIGS | cohort | 22.97 | log_only |
-| DCTH | cohort | 20.62 | log_only |
-| GPK | control | 10.69 | control |
-| RPD | control | 21.36 | control |
+| U | cohort | 54.36 | take |
 
 ## Setups waiting for an hourly trigger
 
@@ -23,23 +16,6 @@ New signals: 8 · Open shadow trades: 8 · Closed so far: 433 · Setups waiting:
 |---|---|---|---|
 | UTZ | control | 2026-11-16 | ema20 |
 | PSNL | cohort | 2026-11-27 | ema20 |
-| AMPL | cohort | 2026-12-22 | ema20 |
-| APPN | cohort | 2026-12-22 | ema20 |
-| ETON | cohort | 2026-12-22 | ema20 |
-| AZTA | cohort | 2026-12-22 | ema20 |
-| TENB | cohort | 2026-12-22 | ema20 |
-| CHYM | cohort | 2026-12-22 | ema20 |
-| NIQ | cohort | 2026-12-22 | ema20 |
-| ARDT | cohort | 2026-12-22 | down_streak |
-| PRCH | cohort | 2026-12-22 | ema20 |
-| CERT | cohort | 2026-12-22 | ema20 |
-| DOCU | cohort | 2026-12-22 | ema20 |
-| U | cohort | 2026-12-22 | ema20 |
-| PLSE | cohort | 2026-12-22 | rsi2 |
-| BOX | cohort | 2026-12-22 | ema20 |
-| LFST | cohort | 2026-12-22 | ema20 |
-| EXLS | cohort | 2026-12-22 | ema20 |
-| KD | control | 2026-12-22 | ema20 |
 | XNCR | cohort | 2026-12-23 | rsi2+ema20+down_streak |
 | VIA | cohort | 2026-12-23 | ema20 |
 | GDYN | cohort | 2026-12-23 | ema20 |
@@ -70,3 +46,33 @@ New signals: 8 · Open shadow trades: 8 · Closed so far: 433 · Setups waiting:
 | RNG | control | 2026-12-24 | ema20 |
 | GEHC | control | 2026-12-24 | ema20 |
 | MBX | control | 2026-12-24 | ema20 |
+| AMPL | cohort | 2026-12-28 | ema20 |
+| XERS | cohort | 2026-12-28 | rsi2+down_streak |
+| APPN | cohort | 2026-12-28 | ema20 |
+| CRCT | cohort | 2026-12-28 | rsi2+ema20 |
+| VSTM | cohort | 2026-12-28 | ema20+down_streak |
+| AZTA | cohort | 2026-12-28 | ema20 |
+| U | cohort | 2026-12-28 | ema20 |
+| CERT | cohort | 2026-12-28 | ema20 |
+| ETON | cohort | 2026-12-28 | ema20 |
+| PD | cohort | 2026-12-28 | ema20 |
+| CHYM | cohort | 2026-12-28 | ema20 |
+| DOCU | cohort | 2026-12-28 | ema20 |
+| BOX | cohort | 2026-12-28 | rsi2+ema20 |
+| AVPT | cohort | 2026-12-28 | down_streak |
+| PRCH | cohort | 2026-12-28 | ema20 |
+| PLSE | cohort | 2026-12-28 | rsi2+down_streak |
+| DCTH | cohort | 2026-12-28 | rsi2+ema20 |
+| STGW | cohort | 2026-12-28 | ema20 |
+| QNST | cohort | 2026-12-28 | rsi2+ema20 |
+| FEIM | cohort | 2026-12-28 | rsi2 |
+| PAA | control | 2026-12-28 | ema20 |
+| ORLY | control | 2026-12-28 | ema20 |
+| TSN | control | 2026-12-28 | ema20 |
+| CALY | control | 2026-12-28 | ema20 |
+| FBIN | control | 2026-12-28 | ema20 |
+| CXW | control | 2026-12-28 | ema20 |
+| PHIN | control | 2026-12-28 | ema20 |
+| LBRX | control | 2026-12-28 | rsi2+ema20 |
+| FWRD | control | 2026-12-28 | ema20 |
+| SARO | control | 2026-12-28 | ema20 |

@@ -863,3 +863,4 @@ signal_id,symbol,trigger_time,source,headlines_48h,news_tone,positive,negative,n
 2026-12-21-PD-c,NYSE:PD,2026-12-21T14:30:00-05:00,tradingview,0,none,0,0,0,
 2026-12-22-CELH-c,NASDAQ:CELH,2026-12-21T15:30:00-05:00,tradingview,0,none,0,0,0,
 2026-12-22-DCTH-c,NASDAQ:DCTH,2026-12-22T09:30:00-05:00,tradingview,0,none,0,0,0,
+2026-12-28-U-c,NYSE:U,2026-12-28T14:30:00-05:00,massive,0,none,0,0,0,

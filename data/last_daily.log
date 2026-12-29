@@ -1,1 +1,7 @@
-[19:23:59] Nothing new to process.
+[22:07:57] Processing: ['2026-12-28']
+
+1 Failed download:
+['WAY']: OperationalError('database is locked')
+[22:08:04] Bars: 141 daily, 139 hourly
+[22:08:04] 2026-12-28: light green, 30 new setups, 3 open trades
+[22:08:17] News tags: 1 of 1 signals from Massive
