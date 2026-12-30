@@ -1,7 +1,3 @@
-[22:07:57] Processing: ['2026-12-28']
-
-1 Failed download:
-['WAY']: OperationalError('database is locked')
-[22:08:04] Bars: 141 daily, 139 hourly
-[22:08:04] 2026-12-28: light green, 30 new setups, 3 open trades
-[22:08:17] News tags: 1 of 1 signals from Massive
+[20:27:43] Processing: ['2026-12-29']
+[20:27:53] Bars: 137 daily, 135 hourly
+[20:27:54] No bars yet for 2026-12-29; stopping here.

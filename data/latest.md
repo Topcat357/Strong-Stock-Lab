@@ -2,13 +2,7 @@
 
 Light for 2026-12-29: **GREEN** (all clear).
 
-New signals: 1 · Open shadow trades: 3 · Closed so far: 439 · Setups waiting: 62
-
-## New signals
-
-| Symbol | Group | Entry | Action |
-|---|---|---|---|
-| U | cohort | 54.36 | take |
+New signals: 0 · Open shadow trades: 3 · Closed so far: 439 · Setups waiting: 62
 
 ## Setups waiting for an hourly trigger
 
