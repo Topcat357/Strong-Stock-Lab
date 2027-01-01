@@ -1,5 +1,8 @@
-[20:13:26] Processing: ['2026-12-29', '2026-12-30']
-[20:13:34] Bars: 137 daily, 135 hourly
-[20:13:35] 2026-12-29: light red, 13 new setups, 6 open trades
-[20:13:35] No bars yet for 2026-12-30; stopping here.
-[20:14:41] News tags: 5 of 5 signals from Massive
+[20:30:32] Processing: ['2026-12-30', '2026-12-31']
+
+1 Failed download:
+['FEIM']: OperationalError('database is locked')
+[20:30:44] Bars: 134 daily, 132 hourly
+[20:30:45] 2026-12-30: light red, 6 new setups, 7 open trades
+[20:30:45] No bars yet for 2026-12-31; stopping here.
+[20:32:04] News tags: 6 of 6 signals from Massive
