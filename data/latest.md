@@ -1,19 +1,16 @@
-# Strong-Stock Lab: 2026-12-30
+# Strong-Stock Lab: 2026-12-31
 
-Light for 2026-12-31: **RED** (SPY below 200-day).
+Light for 2027-01-04: **RED** (SPY below 200-day).
 
-New signals: 6 · Open shadow trades: 7 · Closed so far: 446 · Setups waiting: 46
+New signals: 3 · Open shadow trades: 7 · Closed so far: 449 · Setups waiting: 48
 
 ## New signals
 
 | Symbol | Group | Entry | Action |
 |---|---|---|---|
-| AVAH | cohort | 13.51 | log_only |
-| BWIN | cohort | 32.47 | log_only |
-| GPK | control | 10.61 | control |
-| APPN | cohort | 58.45 | log_only |
-| PD | cohort | 17.58 | log_only |
-| RSKD | cohort | 11.31 | log_only |
+| DFTX | control | 31.63 | control |
+| DCTH | cohort | 19.10 | log_only |
+| LBRX | control | 40.21 | control |
 
 ## Setups waiting for an hourly trigger
 
@@ -21,32 +18,6 @@ New signals: 6 · Open shadow trades: 7 · Closed so far: 446 · Setups waiting:
 |---|---|---|---|
 | UTZ | control | 2026-11-16 | ema20 |
 | PSNL | cohort | 2026-11-27 | ema20 |
-| DFTX | control | 2026-12-24 | ema20 |
-| AMPL | cohort | 2026-12-28 | ema20 |
-| XERS | cohort | 2026-12-28 | rsi2+down_streak |
-| CRCT | cohort | 2026-12-28 | rsi2+ema20 |
-| VSTM | cohort | 2026-12-28 | ema20+down_streak |
-| AZTA | cohort | 2026-12-28 | ema20 |
-| U | cohort | 2026-12-28 | ema20 |
-| CERT | cohort | 2026-12-28 | ema20 |
-| ETON | cohort | 2026-12-28 | ema20 |
-| CHYM | cohort | 2026-12-28 | ema20 |
-| DOCU | cohort | 2026-12-28 | ema20 |
-| BOX | cohort | 2026-12-28 | rsi2+ema20 |
-| PRCH | cohort | 2026-12-28 | ema20 |
-| PLSE | cohort | 2026-12-28 | rsi2+down_streak |
-| DCTH | cohort | 2026-12-28 | rsi2+ema20 |
-| STGW | cohort | 2026-12-28 | ema20 |
-| QNST | cohort | 2026-12-28 | rsi2+ema20 |
-| PAA | control | 2026-12-28 | ema20 |
-| ORLY | control | 2026-12-28 | ema20 |
-| TSN | control | 2026-12-28 | ema20 |
-| CALY | control | 2026-12-28 | ema20 |
-| CXW | control | 2026-12-28 | ema20 |
-| PHIN | control | 2026-12-28 | ema20 |
-| LBRX | control | 2026-12-28 | rsi2+ema20 |
-| FWRD | control | 2026-12-28 | ema20 |
-| SARO | control | 2026-12-28 | ema20 |
 | VIA | cohort | 2026-12-29 | ema20 |
 | XNCR | cohort | 2026-12-29 | ema20 |
 | BRZE | cohort | 2026-12-29 | ema20 |
@@ -65,3 +36,31 @@ New signals: 6 · Open shadow trades: 7 · Closed so far: 446 · Setups waiting:
 | FIGS | cohort | 2026-12-30 | rsi2 |
 | PCOR | cohort | 2026-12-30 | ema20 |
 | OLLI | control | 2026-12-30 | ema20 |
+| AMPL | cohort | 2026-12-31 | ema20 |
+| APPN | cohort | 2026-12-31 | ema20 |
+| CHPT | cohort | 2026-12-31 | rsi2+ema20 |
+| CRCT | cohort | 2026-12-31 | ema20 |
+| VSTM | cohort | 2026-12-31 | rsi2+ema20 |
+| AZTA | cohort | 2026-12-31 | rsi2+ema20 |
+| U | cohort | 2026-12-31 | ema20+down_streak |
+| CERT | cohort | 2026-12-31 | ema20 |
+| ETON | cohort | 2026-12-31 | ema20 |
+| PD | cohort | 2026-12-31 | ema20 |
+| ARDT | cohort | 2026-12-31 | rsi2+ema20 |
+| MGNI | cohort | 2026-12-31 | ema20 |
+| CHYM | cohort | 2026-12-31 | ema20 |
+| DOCU | cohort | 2026-12-31 | ema20 |
+| BOX | cohort | 2026-12-31 | ema20 |
+| PRCH | cohort | 2026-12-31 | ema20 |
+| ANGX | cohort | 2026-12-31 | rsi2+ema20+down_streak |
+| PLSE | cohort | 2026-12-31 | rsi2+down_streak |
+| STGW | cohort | 2026-12-31 | ema20 |
+| QNST | cohort | 2026-12-31 | rsi2+ema20+down_streak |
+| PAA | control | 2026-12-31 | ema20 |
+| TSN | control | 2026-12-31 | ema20 |
+| PRG | control | 2026-12-31 | ema20 |
+| CALY | control | 2026-12-31 | rsi2 |
+| FBIN | control | 2026-12-31 | rsi2+down_streak |
+| CXW | control | 2026-12-31 | ema20 |
+| FWRD | control | 2026-12-31 | rsi2+ema20+down_streak |
+| SARO | control | 2026-12-31 | rsi2+down_streak |
